@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+<script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>SW#2</title>
+
+    <style>
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: rgb(125, 125, 230);
+            font-size: 25px;
+        }
+
+        h3 {
+            font-size: 35px;
+            background-color: rgb(229, 101, 231);
+            color: aquamarine;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 25px;
+            background-color: rgb(220, 138, 221);
+            color: aquamarine;
+            text-align: center;
+        }
+        
+        form {
+        background-color: rgb(139, 219, 248);
+        border-radius: 10px;
+        padding: 40px ;
+        margin: 0 auto;
+        width: 700px;
+        text-align: center;
+        }
+
+        label {
+            font-size: 15px;
+        }
+    </style>
+
+</head>
+<body>
+    
+    <form>
+
+        <h3>Student Grade Calculator</h3>
+
+        <label>First Name:</label>
+         <input type="text" placeholder="Enter your name:" class="form-control" id="fname">
+        <br />
+
+        <label>Last Name:</label>
+        <input type="text" placeholder="Enter your name:" class="form-control" id="lname">
+        <br />
+        <br />
+        <hr />
+
+        <h2>Enter Your Grades:</h2>
+
+        <label>English:</label>
+        <input type="text" id="eng" class="form-control">
+        <br />
+
+        <label>Math:</label>
+        <input type="text" id="mathymatiks" class="form-control">
+        <br />
+
+        <label>Science:</label>
+        <input type="text" id="sci" class="form-control">
+        <br />
+
+        <label>Social Studies:</label>
+        <input type="text" id="socsci" class="form-control">
+        <br />
+
+        <label>Foreign Languages:</label>
+        <input type="text" id="lang" class="form-control">
+        <br />
+
+        <label>Filipino:</label>
+        <input type="text" id="fil" class="form-control">
+        <br />
+        <br />
+        <hr />
+
+        <button type="button" py-click="getting_genaverage">Compute General Weighted Average</button>
+        <br />
+        
+        <button type="button" onClick="window.location.reload()">Refresh</button>
+        <hr />
+
+
+    </form>
+
+        <div id="output"></div>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
